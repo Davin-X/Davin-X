@@ -1,6 +1,6 @@
 # Devendra Kumar
 
-Software Engineer III · backend & data engineering at scale · previously IQVIA, EY, HSBC
+Software Engineer III · backend & data engineering at scale
 
 Scala/Java services, Spark batch and streaming pipelines, AWS and Databricks. On the side, free open-source Mac apps.
 
